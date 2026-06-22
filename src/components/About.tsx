@@ -20,7 +20,7 @@ export default function About() {
               <img
                 src={siteData.doctor.image}
                 alt={siteData.doctor.name}
-                className="w-full h-[500px] object-cover rounded-lg"
+                className="w-[90%] h-[500px] object-cover rounded-lg"
               />
             </div>
           </motion.div>
